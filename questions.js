@@ -282,17 +282,17 @@ questions =
             "Most bad things happening in the world are caused by us turning away from religion"
         ]],[//Progressive-Traditional
         [//4
-            "If AI could rule more effectively than humans, then AI should rule",
-            "Genetic modification is a force for good, even on humans.",
+            "We need to start closing all the anti-abortion crisis pregnancy centres",
+            "Genetic modification of food is lifesaving",
             "Tradition just hinders the progress of technology"
         ],
         [//3
-            "Automation overall is extremely good for society",
+            "We should be abolishing copyright",
             "Traditions are of no value on their own.",
             "When people have already suffered for technology to be developed, we should use that technology"
         ],
         [//2
-            "We should put effort into getting a person on Mars in the near future",
+            "We should put effort into Mars travel in the near future",
             "Testing products on animals is ethical",
             "Technological progress is usually good"
             
@@ -300,66 +300,80 @@ questions =
         [//1
             "Human Caused climate change is currently one of the greatest threats to our way of life.",
             "Environmental regulations are essential.",
-            "A better world will come from automation, science, and technology."
+            "A better world will come from automation, science, and technology.",
+            "We should
         ],
         [//-1
             "To chase progress at all costs is dangerous.",
-            "Technology is not always beneficial",
-            "Traditions are important"
+            "Medical and vaccine developments are not always beneficial",
+            "Traditions are important",
+            "We are progressing too fast"
         ],
         [//-2
-            "Technology is negatively affecting modern society",
+            "Technology is negatively affecting modern society rather than it needing to be seized from the bourgeois",
             "Genetic modification should be used rarely, if ever",
-            "Maintaining family values is essential."
+            "Maintaining family values is essential.",
+            "I disapprove of vaccine mandates"
         ],
         [//-3
             "Society was better many years ago than it is now.",
             "It is important that we maintain the traditions of our past.",
-            "The elders in society know the best path for it"
+            "The elders in society know the best path for it",
+            "I do not trust the COVID-19 vaccine."
         ],
         [//-4
             "Traditional medicines are often more effective than modern medicines",
             "The Internet should be banned",
-            "We must go back to a basic way of life without modern conveniences."
+            "We must go back to a basic way of life without modern conveniences.",
+            "We should ban all water fluoridation."
+            
         ]],[//Assimilationist-Multiculturalist
         [//4
             "Foreigners should never enter the country",
             "We should not allow any refugees",
-            "Only our national language(s) should be spoken in our country"
+            "Only our national language(s) should be spoken in our country",
+            "We should ban undocumented people from voting."
         ],
         [//3
             "Only extremely talented immigrants, if that, should be permitted to enter the country",
             "If we accept migrants at all, it is important that they assimilate into our culture.",
-            "Immigrants can never really adapt to our way of life"
+            "Immigrants can never really adapt to our way of life",
+            "Undocumented immigrants should not have a right to tuition assistance"
         ],
         [//2
             "In general, immigrants are bad for the country",
             "A nation's culture is important to protect",
-            "Illegal immigrants do not provide a benefit to the hosting country"
+            "Undocumented immigrants do not provide a benefit to the hosting country",
+            "Undocumented immigrants should not have a right to food stamps."
         ],
         [//1
             "Illegal immigrants should be deported in most or all cases",
             "Immigrants should be expected to learn the language of the country",
-            "Border protection is important"
+            "Border protection is important",
+            "Some TPS protections have to expire."
         ],
         [//-1
             "We should be taking in more refugees",
             "Immigrants are a net positive",
-            "I enjoy some foreign cultures"
+            "I enjoy some foreign cultures",
+            "We should have more diverse holidays recognised."
         ],
         [//-2
             "No cultures are superior to others.",
             "We should be more accepting to other cultures",
-            "All societies are a blend of cultures"
+            "All societies are a blend of cultures",
+            "I support bicultural education."
         ],
         [//-3
             "Everybody should speak at least two languages",
             "All humans share a common identity",
-            "Our culture would be better with other cultures mixed in more"
+            "Our culture would be better with other cultures mixed in more",
+            "ICE and CBP should be abolished."
         ],
         [//-4
             "Governments should be as concerned about foreign citizens as they are about those within their borders.",
             "Anybody who wants to enter the country should be able to",
-            "The benefits of open borders would outweigh the costs"
+            "The benefits of open borders would outweigh the costs",
+            "We should abolish borders."
         ]
     ]];
